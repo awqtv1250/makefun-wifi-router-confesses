@@ -1,5 +1,5 @@
 import { mkdirSync, writeFileSync } from 'fs';
-// The router's midnight confession, in its own words:
+// Revised: the router's midnight confession, deadpan and specific:
 const parts = [
   "I don't die at midnight — I reboot to escape ",
   'your 47 tabs, three video calls, and that one printer ',
